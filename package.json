@@ -1,0 +1,15 @@
+{
+  "name": "kantongin",
+  "version": "1.0.0",
+  "description": "Kantongin - Catatan Keuangan by Insan Creative",
+  "scripts": {
+    "copy": "mkdir -p www && cp node_modules/@supabase/supabase-js/dist/umd/supabase.js www/supabase.js",
+    "sync": "npm run copy && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/core": "^6.1.0",
+    "@supabase/supabase-js": "^2.0.0"
+  }
+}

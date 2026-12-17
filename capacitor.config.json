@@ -1,0 +1,6 @@
+{
+  "appId": "id.insancreative.kantongin",
+  "appName": "Kantongin",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0f9d78" }
+}
